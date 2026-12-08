@@ -17,13 +17,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The polite opening: the machine states the task as a favour.
-const task = "Please click every bicycle to prove you are human.";
+const task = "Please click every bicycle to prove you're human.";
 
 // The smug aside: the machine lets slip how fast robots do this.
-const sting = "Robots pass this in 0.4 seconds,";
+const sting = "Robots finish this in 0.4 seconds,";
 
 // The fake encouragement: polite, warm, and not remotely reassuring.
-const sendoff = "but take your time — I am sure you will do great.";
+const sendoff = "but take your time — I'm sure you'll do great.";
 
 const line = [task, sting, sendoff].join(" ");
 
